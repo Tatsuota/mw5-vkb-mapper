@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.bak
+
+# PyInstaller build output
+build/
+*.exe
+*.spec
