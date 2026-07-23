@@ -5,5 +5,4 @@ __pycache__/
 
 # PyInstaller build output
 build/
-*.exe
 *.spec
