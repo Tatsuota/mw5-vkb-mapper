@@ -1,7 +1,5 @@
 # MW5 VKB HOSAS Mapper
 
-*Built with [Claude Code](https://claude.com/claude-code).*
-
 ![MW5 VKB HOSAS Mapper screenshot](docs/screenshot.png)
 
 ## Download
